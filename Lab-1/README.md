@@ -7,8 +7,8 @@
 | File | Description |
 |---|---|
 | [`Exp1_24EU04226.ipynb`](Exp1_24EU04226.ipynb) | Executed Google Colab notebook (15/15 cells, 0 errors, 17 plots) |
-| [`Exp1_24EU04226_FINAL_20p_Duplex.docx`](Exp1_24EU04226_FINAL_20p_Duplex.docx) | Editable A4 Word lab record (20 pages / 10 sheets duplex) |
-| [`Exp1_24EU04226_FINAL_20p_Duplex.pdf`](Exp1_24EU04226_FINAL_20p_Duplex.pdf) | Print-ready A4 duplex PDF (light ink-saver Colab cards) |
+| [`Exp1_24EU04226_FINAL_26p_Duplex.docx`](Exp1_24EU04226_FINAL_26p_Duplex.docx) | Editable A4 Word lab record (26 pages / 13 sheets duplex) |
+| [`Exp1_24EU04226_FINAL_26p_Duplex.pdf`](Exp1_24EU04226_FINAL_26p_Duplex.pdf) | Print-ready A4 duplex PDF (light ink-saver Colab cards) |
 | [`code/`](code/) | Standalone Python scripts for Tasks 1–4 & Post-Lab |
 | [`outputs/console/`](outputs/console/) | 22 light ink-saver Colab console output screenshots |
 | [`outputs/plots/`](outputs/plots/) | 17 Matplotlib/Seaborn plots labeled `(24EU04226)` |
