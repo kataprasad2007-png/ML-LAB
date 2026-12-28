@@ -1,4 +1,4 @@
-# 24CS386: Machine Learning Algorithms Lab (VI Semester)
+# 24CS387: Machine Learning Algorithms Lab (VI Semester)
 
 **Reg. No.:** `24EU04226`  
 **Google Colab (Executed, `/usr/bin/python3`, NumPy `2.4.6`):** [Open Lab 1 in Colab](https://colab.research.google.com/drive/1tXb9wUyhjgGIRba9W_9k5iNpc9ox-bxg)

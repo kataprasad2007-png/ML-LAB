@@ -1,5 +1,5 @@
 """
-24CS386: Machine Learning Algorithms Lab (VI Semester)
+24CS387: Machine Learning Algorithms Lab (VI Semester)
 Lab 1 — Data Acquisition, Exploration, and Statistical Analysis
 Reg. No.: 24EU04226
 """
